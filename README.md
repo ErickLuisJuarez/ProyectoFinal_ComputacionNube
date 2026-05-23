@@ -203,9 +203,9 @@ El microservicio responde normalmente mostrando la información completa del pro
 
 ### Captura
 
-```md
+
 ![funcionamiento_normal](img/funcionamiento_normal.png)
-```
+
 
 ---
 
@@ -227,9 +227,8 @@ http://localhost:8002/ver/10/cantidad/5
 
 ### Captura
 
-```md
 ![circuit_breaker](img/circuit_breaker.png)
-```
+
 
 ---
 
@@ -251,9 +250,9 @@ http://localhost:8002/ver-timeout/1/cantidad/5
 
 ### Captura
 
-```md
+
 ![time_limiter](img/time_limiter.png)
-```
+
 
 ---
 
